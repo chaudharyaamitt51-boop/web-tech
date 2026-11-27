@@ -141,7 +141,7 @@
            border-radius: 10px;
             border: 2px solid black;
             height: 400px;
-            width: 800px;
+            width: 600px;
             padding: 30px;
             box-shadow: 3px 4px 15px #3d0118;
             background-color: #F2F0EA;
@@ -166,7 +166,7 @@
             width: 100%;
         }
 
-        #firstname,#lastname,#email,#phone, #password{
+        #username, #firstname,#lastname,#email,#phone, #password{
             height: 10px;
             width: 200px;
             border-radius: 10px;

@@ -5,27 +5,139 @@
 
         Basic HTML
     </title>
+    <style>
+        table{
+    color: rgb(250, 248, 248);
+          
+           border: 1px solid red;
+           border-radius: 10px;
+           padding: 1px;
+           margin: 20px;
+           gap: 20px;
+
+        }
+
+        
+    
+td, td{
+    padding: 10px;
+
+}
+th{
+    background-color: purple;
+}
+tr:nth-child(odd){
+    
+  background-color: #000000;
+}
+
+tr:nth-child(even) {
+  background-color: #fd0000;
+}
+ul{
+    list-style-type:"@" ;
+}
+    </style>
 </head>
 <body>
-    <h1 style="background-color: rgb(255, 0, 0);">This is h1</h1>
-    <h2>This is h2</h2>
-    <h3>This is h3</h3>
-    <h4>This is h4</h4>
-    <h5>This is h5</h5>
-    <h6>This is h6</h6>
+    <h1 style="background-color: rgb(255, 0, 0);">tdis is h1</h1>
+    <h2>tdis is h2</h2>
+    <h3>tdis is h3</h3>
+    <h4>tdis is h4</h4>
+    <h5>tdis is h5</h5>
+    <h6>tdis is h6</h6>
     <div>
         <i>
 
-            This div tag this is also a block element
+            tdis div tag tdis is also a block element
         </i>
         </div>
     <p><b>
 
-        This is paragraph tag this is also a block element
+        tdis is paragraph tag tdis is also a block element
     </b>
 </p>
     <a href="">Home</a>
     <a href="">About Us</a>
     <a href="">Contact Us</a>
+
+
+
+
+
+    <table border="1">
+        <tdead>
+            <tr>
+                <th colspan="2">fullname</th>
+                <th>phone</th>
+                <th>address</th>
+            </tr>
+        </tdead>
+
+        <tbody >
+            <tr class="odd">
+                <td >John</td>
+                <td>Nash</td>
+                <td >9841245412</td>
+                <td rowspan="2">KTM</td>
+            </tr>
+
+              <tr class="even">
+                <td>frijal</td>
+                <td>shahi</td>
+                <td>9841261542</td>
+         
+            </tr>
+
+              <tr class="odd">
+                <td>sabin</td>
+                <td>shrestda</td>
+                <td>9841245412</td>
+                <td>america</td>
+            </tr>
+
+              <tr class="even">
+                <td>shreyan</td>
+                <td>shrestda</td>
+                <td>9841245412</td>
+                <td>california</td>
+            </tr>
+
+              <tr class="odd">
+                <td>udaya</td>
+                <td>dahit</td>
+                <td>9841245412</td>
+                <td>dang</td>
+            </tr>
+
+              <tr class="even">
+                <td>abishek</td>
+                <td>chapagain</td>
+                <td>9841245412</td>
+                <td>palpa</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <label for="phone">Mobile phone brands unordered list</label>
+        <ul>
+            <li>Apple</li>
+            <li>Samsung</li>
+            <li>Realme</li>
+        </ul>
+
+        <label for="sem">Sem ordered list</label>
+        <ol type="1">
+            <li>Sem 1</li>
+            <li>Sem 2</li>
+            <li>Sem 3</li>
+            <li>Sem 4</li>
+
+        </ol>
+        <dl>
+            <dt>title</dt>
+            <dd>description</dd>
+        </dl>
+    
 </body>
 </html>
