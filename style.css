@@ -1,0 +1,204 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        #nav_bar {
+            background-color: #A8D5E3;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+        }
+
+        #nav_bar a {
+            color: rgb(23, 4, 90);
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        #nav_bar a:hover {
+            color: rgb(161, 161, 161);
+        }
+
+        #slider {
+            width: 100%;
+            background-color: rgb(255, 255, 255);
+            display: flex;
+            height: 250px;
+            gap: 10px;
+        }
+
+        #left{
+            width: 60%;
+            background-color: rgb(255, 255, 255);
+        }
+
+        #left img{
+            height: 250px;
+            width: 100%;
+            display: flex;
+            border-radius: 20px;
+            padding: 10px;
+        }
+
+        
+        #top img{
+            border-radius: 50px;
+            height: 100%;
+            padding: 10px;
+            width: 100%;
+            display: flex;
+        
+        }
+
+        
+        #bottom img{
+            border-radius: 20px;
+            padding: 10px;
+            background-color: white;
+            height: 100%;
+            width: 100%;
+            display: flex;
+        
+        }
+
+        
+        #right{
+            width: 40%;
+            background-color: rgb(255, 255, 255);
+        }
+
+        
+        #top{
+            height: 50%;
+            background-color: rgb(255, 255, 255);
+        }
+
+        
+        #bottom{
+            height: 50%;
+            background-color: rgb(250, 244, 244);
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            background-color: #A8D5E3;
+         
+            padding: 50px;
+   
+            
+            
+        }
+
+
+        .products button{
+          width: 60%;
+          border: none;
+          background-color: rgb(10, 6, 0);
+          font-size: 12px ;  
+          border-radius: 10px;
+          color: aliceblue;
+          padding: 10px;
+          cursor: pointer;
+          margin: 10px;
+        }
+        .product {
+            background-color: white;
+            width: 180px;
+            padding: 15px;
+            text-align: center;
+            flex-shrink: 0;
+            border-radius: 10px;
+        }
+
+        .product img {
+            height: 120px;
+            width: 100%;
+            object-fit: contain;
+            margin: 10px 0;
+        }
+
+        #login_form{
+           border-radius: 10px;
+            border: 2px solid black;
+            height: 250px;
+            width: 350px;
+            padding: 20px;
+            box-shadow: 3px 4px 15px #3d0118;
+            background-color: #F2F0EA;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1px;
+        }
+        
+        #register_form{
+           border-radius: 10px;
+            border: 2px solid black;
+            height: 400px;
+            width: 800px;
+            padding: 30px;
+            box-shadow: 3px 4px 15px #3d0118;
+            background-color: #F2F0EA;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1px;
+        }
+        #register_form label{
+            display: inline-block;
+            width: 150px;
+        }
+
+        #hobbies{
+            display: inline-block;
+        }
+        #login-container{
+             display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            width: 100%;
+        }
+
+        #firstname,#lastname,#email,#phone, #password{
+            height: 10px;
+            width: 200px;
+            border-radius: 10px;
+            border: 1px solid black;
+        }
+
+        #submit_btn{
+            height: 44px;
+            width: 60px;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid black;
+            border-radius: 10px;
+            cursor: pointer;
+            
+       
+        
+        }
+        .form_item{
+            margin-top: 10px;
+             display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form_item input{
+            padding: 10px;
+        }
+
+        footer {
+            background-color: rgb(53, 148, 148);
+            width: 100%;
+            padding: 15px;
+            text-align: center;
+        }
